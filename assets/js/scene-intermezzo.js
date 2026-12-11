@@ -140,7 +140,7 @@ export function initIntermezzoScene() {
     topSpin.rotation.x = rotY * 1.4;
     botSpin.rotation.x = rotY * 1.1;
 
-    roller.position.y = -0.5 + Math.sin(floatT * 0.5) * 0.1;
+    roller.position.y = -0.25 + Math.sin(floatT * 0.5) * 0.1;
 
     renderer.render(scene, camera);
   }
