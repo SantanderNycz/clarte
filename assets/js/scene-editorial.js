@@ -134,7 +134,7 @@ export function initEditorialScene() {
   // tilt so the bristle face is angled toward the camera; nudge to panel side
   pad.rotation.z = 0.15;
   pad.rotation.x = -0.08;
-  pad.position.set(0.7, 0.2, 0);
+  pad.position.set(0.7, 0, 0);
 
   // ── lighting — soft + dimmed ~35% from the earlier pass (opaque, not shiny) ──
   scene.add(new THREE.AmbientLight(0xC8EFE3, 0.62));
@@ -174,7 +174,7 @@ export function initEditorialScene() {
     // scroll → rotation direction and speed (reveals bristle face ↔ button)
     rotY += 0.003 + scroll.delta * 0.0072;
     pad.rotation.y = rotY;
-    pad.position.y = 0.2 + Math.sin(floatT * 0.5) * 0.14;
+    pad.position.y = Math.sin(floatT * 0.5) * 0.14;
 
     renderer.render(scene, camera);
   }

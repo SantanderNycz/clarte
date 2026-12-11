@@ -32,11 +32,12 @@
 /* 3D canvas — top-right, large */
 #canvas-hero {
   position: absolute;
-  top: -60px;
-  right: -80px;
+  top: 50%;
+  transform: translateY(-50%);
+  right: -20px;
   width: 56vw;
   max-width: 820px;
-  height: 110%;
+  height: 100%;
   pointer-events: none;
   z-index: 1;
 }

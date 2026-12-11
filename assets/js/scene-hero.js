@@ -130,7 +130,7 @@ export function initHeroScene() {
   }
 
   // position & tilt whole bottle — moved left (x smaller) so more is visible
-  bottle.position.set(0.5, -0.5, 0);
+  bottle.position.set(0.3, 0, 0);
   bottle.rotation.z = -0.12;
 
   // ── ambient droplets floating nearby ──
@@ -182,7 +182,7 @@ export function initHeroScene() {
 
     rotY += 0.004 + scroll.delta * 0.0084;
     bottle.rotation.y = rotY;
-    bottle.position.y = -0.5 + Math.sin(floatT * 0.55) * 0.18;
+    bottle.position.y = Math.sin(floatT * 0.55) * 0.18;
 
     // bubbles drift upward and recycle
     bubbles.forEach(b => {
