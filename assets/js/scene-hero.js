@@ -130,12 +130,12 @@ export function initHeroScene() {
   }
 
   // position & tilt whole bottle — moved left (x smaller) so more is visible
-  bottle.position.set(0.3, 0, 0);
+  bottle.position.set(0.3, -1.2, 0);
   bottle.rotation.z = -0.12;
 
   // ── ambient droplets floating nearby ──
   const drops = [];
-  [[-2.6, 1.2, 0.5], [2.4, 2.0, -0.3], [-2.0, -2.2, 0.2], [2.8, -1.0, 0.4]].forEach(([x, y, z]) => {
+  [[2.4, 2.0, -0.3], [-2.0, -2.2, 0.2], [2.8, -1.0, 0.4]].forEach(([x, y, z]) => {
     const d = new THREE.Mesh(
       new THREE.SphereGeometry(0.13, 20, 20),
       new THREE.MeshPhongMaterial({ color: 0xC8B89A, transparent: true, opacity: 0.55, shininess: 200 })
@@ -182,7 +182,7 @@ export function initHeroScene() {
 
     rotY += 0.004 + scroll.delta * 0.0084;
     bottle.rotation.y = rotY;
-    bottle.position.y = Math.sin(floatT * 0.55) * 0.18;
+    bottle.position.y = -1.2 + Math.sin(floatT * 0.55) * 0.18;
 
     // bubbles drift upward and recycle
     bubbles.forEach(b => {
